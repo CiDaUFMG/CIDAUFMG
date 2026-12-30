@@ -5,8 +5,8 @@
 <h1 align="center">CiDa — Ciência de Dados, IA e Animais</h1>
 
 <p align="center">
-  <b>Grupo de Estudos e Pesquisa da Escola de Veterinária — UFMG</b><br>
-  <i>Inovação tecnológica, inteligência artificial e análise de dados aplicadas à saúde animal e medicina veterinária.</i>
+  <b>Grupo de Estudos e Pesquisa da Escola de Veterinária da UFMG</b><br>
+  <i>Inteligência artificial e análise de dados aplicadas à medicina veterinária.</i>
 </p>
 
 <!-- <p align="center">
