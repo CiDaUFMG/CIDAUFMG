@@ -2,7 +2,7 @@
   <img src="/site/assets/logo-preto-ingles-final-cida.png" alt="CiDa UFMG Logo" width="450px">
 </p>
 
-<h1 align="center">CiDa — Ciência de Dados, IA e Animais</h1>
+<h1 align="center">CiDa [Ciência de Dados, IA e Animais]</h1>
 
 <p align="center">
   <b>Grupo de Estudos e Pesquisa da Escola de Veterinária da UFMG</b><br>
