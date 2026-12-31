@@ -2,7 +2,101 @@
 layout: default
 ---
 
-{% for item in site.data.menu %}
+<!-- ==================================================
+     01. QUADRO PRINCIPAL DA PÁGINA INICIAL
+     ================================================== -->
+
+<section class="hero">
+
+  <div>
+
+    <!-- Identificação institucional -->
+
+    <p class="eyebrow">
+      {{ page.hero_eyebrow | escape | upcase }}
+    </p>
+
+
+    <!-- Título principal -->
+
+    <h1>{{ page.hero_title | escape }}</h1>
+
+
+    <!-- Texto introdutório -->
+
+    <p>{{ page.hero_subtitle | escape }}</p>
+
+
+    <!-- Notícia ou conteúdo em destaque -->
+
+    {% if page.hero_highlight %}
+
+      <div class="hero-highlight">
+
+        <strong>
+          {{ page.hero_highlight_title | escape }}
+        </strong>
+
+        <p>{{ page.hero_highlight | escape }}</p>
+
+      </div>
+
+    {% endif %}
+
+
+    <!-- Botão Saiba mais -->
+
+    {% if page.hero_link %}
+
+      <a class="primary"
+         href="{{ page.hero_link | relative_url }}">
+        Saiba mais
+      </a>
+
+    {% endif %}
+
+  </div>
+
+
+  <!-- Logotipo principal do CiDa -->
+
+  <div class="hero-logo">
+
+    <img src="{{ '/assets/imagens/logo-cida.png' | relative_url }}"
+         alt="CiDa — Ciência de Dados, IA e Animais"
+         class="light-logo">
+
+    <img src="{{ '/assets/imagens/logo-cida-escuro.png' | relative_url }}"
+         alt="CiDa — Ciência de Dados, IA e Animais"
+         class="dark-logo">
+
+  </div>
+
+</section>
+
+
+<!-- ==================================================
+     02. CONTEÚDO TEXTUAL DA PÁGINA INICIAL
+     ================================================== -->
+
+<section class="prose home-intro">
+
+  {{ content }}
+
+</section>
+
+
+<!-- ==================================================
+     03. CARTÕES DE NAVEGAÇÃO
+     ================================================== -->
+
+<section>
+
+  <h2>Explore o site</h2>
+
+  <div class="cards">
+
+    {% for item in site.data.menu %}
 
       {% if item.description %}
 
