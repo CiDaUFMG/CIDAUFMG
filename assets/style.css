@@ -158,6 +158,35 @@ nav a:hover {
     font-size: .82rem;
 }
 
+/* Agrupamento dos botões de tema e idioma */
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 8px;
+    margin-left: auto;
+}
+
+.header-actions .theme {
+    margin-left: 0;
+    white-space: nowrap;
+}
+
+/* Botão de alternância de idioma */
+
+.language-switch {
+    text-decoration: none;
+    text-align: center;
+}
+
+/* Versão em inglês ainda em desenvolvimento */
+
+.language-switch:disabled {
+    opacity: 1;
+    cursor: default;
+}
+
 
 /* ==================================================
    04. CONTEÚDO E TIPOGRAFIA
@@ -471,7 +500,7 @@ p {
     flex-wrap: nowrap;
     gap: 24px;
     margin-left: 0;
-    transform: translateX(30px);
+    transform: translateX(40px);
 }
 
 
