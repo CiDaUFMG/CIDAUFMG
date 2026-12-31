@@ -66,3 +66,77 @@
     }
 
 }
+
+/* =========================================
+   RODAPÉ INSTITUCIONAL
+   ========================================= */
+
+/* Alinhamento geral do rodapé */
+
+.footer .footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 24px;
+}
+
+/* Textos posicionados à esquerda */
+
+.footer-copy {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+/* Logotipos posicionados à direita */
+
+.footer .partners {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex: 0 0 auto;
+    flex-wrap: nowrap;
+    gap: 18px;
+    margin-left: auto;
+}
+
+/* Hiperlinks dos logotipos */
+
+.footer .partners a {
+    display: inline-flex;
+    align-items: center;
+}
+
+/* Tamanho dos logotipos */
+
+.footer .partners img {
+    width: auto;
+    height: 68px;
+    max-width: 155px;
+    max-height: none;
+    object-fit: contain;
+}
+
+/* Adaptação para dispositivos móveis */
+
+@media (max-width: 760px) {
+
+    .footer .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .footer .partners {
+        margin-left: 0;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .footer .partners img {
+        height: 50px;
+        max-width: 115px;
+    }
+
+}
