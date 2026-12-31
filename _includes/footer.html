@@ -1,11 +1,11 @@
 <footer class="footer">
   <div class="wrap footer-inner">
 
-    <!-- Textos e redes sociais -->
+    <!-- 01. Identificação institucional e redes sociais -->
 
     <div class="footer-copy">
 
-      <strong>CiDa - Ciência de Dados. IA & Animais</strong>
+      <strong>CiDa - Ciência de Dados, IA & Animais</strong>
 
       <p>Escola de Veterinária · Universidade Federal de Minas Gerais</p>
 
@@ -17,28 +17,67 @@
 
     </div>
 
-    <!-- Logotipos institucionais -->
+
+    <!-- 02. Logotipos institucionais -->
 
     <div class="partners">
 
-      <!-- CiDa -->
+      <!-- CiDa: envio de e-mail -->
 
-      <img src="{{ '/assets/imagens/logo-cida-compacta.png' | relative_url }}" alt="CiDa" class="light-logo">
-      <img src="{{ '/assets/imagens/logo-cida-compacta-escuro.png' | relative_url }}" alt="CiDa" class="dark-logo">
+      <a href="mailto:cidavetufmg@gmail.com"
+         aria-label="Enviar e-mail ao CiDa"
+         title="Enviar e-mail ao CiDa">
+
+        <img src="{{ '/assets/imagens/logo-cida-compacta.png' | relative_url }}" alt="CiDa" class="light-logo">
+
+        <img src="{{ '/assets/imagens/logo-cida-compacta-escuro.png' | relative_url }}" alt="CiDa" class="dark-logo">
+
+      </a>
+
 
       <!-- Escola de Veterinária -->
 
-      <a href="https://www.vet.ufmg.br/" aria-label="Site da Escola de Veterinária da UFMG">
+      <a href="https://www.vet.ufmg.br/"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="Site da Escola de Veterinária"
+         title="Escola de Veterinária da UFMG">
+
         <img src="{{ '/assets/imagens/logo-veterinaria.png' | relative_url }}" alt="Escola de Veterinária" class="light-logo">
+
         <img src="{{ '/assets/imagens/logo-veterinaria-escuro.png' | relative_url }}" alt="Escola de Veterinária" class="dark-logo">
+
       </a>
+
 
       <!-- UFMG -->
 
-      <a href="https://www.ufmg.br/" aria-label="Site da UFMG">
+      <a href="https://www.ufmg.br/"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="Site da UFMG"
+         title="Universidade Federal de Minas Gerais">
+
         <img src="{{ '/assets/imagens/logo-ufmg.png' | relative_url }}" alt="UFMG" class="light-logo">
+
         <img src="{{ '/assets/imagens/logo-ufmg-escuro.png' | relative_url }}" alt="UFMG" class="dark-logo">
+
       </a>
+
+    </div>
+
+
+    <!-- 03. Contador de visitas -->
+
+    <div class="footer-visitors">
+
+      <strong>Visitantes</strong>
+
+      <img
+        src="https://hits.sh/cidaufmg.github.io/CIDAUFMG.svg?view=total&amp;label=%20&amp;color=b83e16&amp;labelColor=b83e16&amp;style=flat-square"
+        alt="Contador de visitas"
+        title="Total de acessos registrados"
+        referrerpolicy="no-referrer">
 
     </div>
 
