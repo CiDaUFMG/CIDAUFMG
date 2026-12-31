@@ -1,6 +1,21 @@
----
-layout: default
----
-<section class="hero"><div><p class="eyebrow">{{ page.hero_eyebrow | escape | upcase }}</p><h1>{{ page.hero_title | escape }}</h1><p>{{ page.hero_subtitle | escape }}</p><a class="primary" href="{{ '/pesquisa/' | relative_url }}">Conheça a pesquisa</a></div><div class="hero-logo"><img src="{{ '/assets/imagens/logo-cida.png' | relative_url }}" alt="CiDa — Ciência de Dados, IA e Animais" class="light-logo"><img src="{{ '/assets/imagens/logo-cida-escuro.png' | relative_url }}" alt="CiDa — Ciência de Dados, IA e Animais" class="dark-logo"></div></section>
-<section class="prose home-intro">{{ content }}</section>
-<section><h2>Explore o site</h2><div class="cards">{% for item in site.data.menu %}{% if item.description %}<a class="tile" href="{{ item.url | relative_url }}"><h3>{{ item.title | escape }}</h3><p>{{ item.description | escape }}</p><span class="more">Acessar →</span></a>{% endif %}{% endfor %}</div></section>
+{% for item in site.data.menu %}
+
+      {% if item.description %}
+
+        <a class="tile" href="{{ item.url | relative_url }}">
+
+          <h3>{{ item.title | escape }}</h3>
+
+          <p>{{ item.description | escape }}</p>
+
+          <span class="more">Acessar →</span>
+
+        </a>
+
+      {% endif %}
+
+    {% endfor %}
+
+  </div>
+
+</section>
