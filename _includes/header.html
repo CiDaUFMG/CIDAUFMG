@@ -1,10 +1,28 @@
-<header class="top"><div class="wrap top-inner">
-<a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/imagens/logo-cida-compacta.png' | relative_url }}" alt="CiDa" class="light-logo"><img src="{{ '/assets/imagens/logo-cida-compacta-escuro.png' | relative_url }}" alt="CiDa" class="dark-logo"><span>UFMG</span></a>
-<button class="theme" type="button" id="theme" hidden>Alternar tema</button>
-<nav aria-label="Menu principal">
-{% for item in site.data.menu %}
-{% assign active = false %}{% assign length = item.url | size %}{% assign prefix = page.url | slice: 0, length %}
-{% if page.url == item.url or item.url != '/' and prefix == item.url %}{% assign active = true %}{% endif %}
-<a href="{{ item.url | relative_url }}"{% if active %} class="active"{% endif %}{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
-{% endfor %}
-</nav></div></header>
+<header class="top">
+  <div class="wrap top-inner">
+
+    <nav aria-label="Menu principal">
+
+      {% for item in site.data.menu %}
+
+        {% assign active = false %}
+        {% assign length = item.url | size %}
+        {% assign prefix = page.url | slice: 0, length %}
+
+        {% if page.url == item.url or item.url != '/' and prefix == item.url %}
+          {% assign active = true %}
+        {% endif %}
+
+        <a href="{{ item.url | relative_url }}"
+           {% if active %}class="active"{% endif %}
+           {% if page.url == item.url %}aria-current="page"{% endif %}>
+          {{ item.title | escape }}
+        </a>
+
+      {% endfor %}
+
+    </nav>
+
+    <button class="theme" type="button" id="theme" hidden>
+      Alternar tema
+    </button>
