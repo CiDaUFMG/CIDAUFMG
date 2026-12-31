@@ -290,6 +290,26 @@ p {
     padding: 12px;
 }
 
+/* Notícia ou conteúdo em destaque */
+
+.hero-highlight {
+    margin-top: 24px;
+    margin-bottom: 20px;
+}
+
+.hero-highlight strong {
+    display: block;
+    color: var(--accent);
+    font-size: 1.12rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.hero-highlight p {
+    margin: 0;
+    line-height: 1.6;
+}
+
 /* Botão principal */
 
 .primary {
