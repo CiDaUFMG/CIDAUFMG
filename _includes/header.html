@@ -1,5 +1,8 @@
 <header class="top">
+
   <div class="wrap top-inner">
+
+    <!-- Menu principal -->
 
     <nav aria-label="Menu principal">
 
@@ -23,43 +26,49 @@
 
     </nav>
 
+
     <!-- Botões de tema e idioma -->
 
-<div class="header-actions">
+    <div class="header-actions">
 
-  <!-- Alternância entre tema claro e escuro -->
+      <!-- Alternância entre tema claro e escuro -->
 
-  <button class="theme" type="button" id="theme" hidden>
-    Alternar tema
-  </button>
+      <button class="theme" type="button" id="theme" hidden>
+        Alternar tema
+      </button>
 
-  <!-- Alternância entre português e inglês -->
 
-  {% if page.lang == 'en' %}
+      <!-- Alternância entre português e inglês -->
 
-    <a class="theme language-switch"
-       href="{{ '/' | relative_url }}"
-       lang="pt-BR">
-      Português
-    </a>
+      {% if page.lang == 'en' %}
 
-  {% elsif site.english_enabled %}
+        <a class="theme language-switch"
+           href="{{ '/' | relative_url }}"
+           lang="pt-BR">
+          Português
+        </a>
 
-    <a class="theme language-switch"
-       href="{{ '/en/' | relative_url }}"
-       lang="en">
-      English
-    </a>
+      {% elsif site.english_enabled %}
 
-  {% else %}
+        <a class="theme language-switch"
+           href="{{ '/en/' | relative_url }}"
+           lang="en">
+          English
+        </a>
 
-    <button class="theme language-switch"
-            type="button"
-            title="Versão em inglês em desenvolvimento"
-            disabled>
-      English
-    </button>
+      {% else %}
 
-  {% endif %}
+        <button class="theme language-switch"
+                type="button"
+                title="Versão em inglês em desenvolvimento"
+                disabled>
+          English
+        </button>
 
-</div>
+      {% endif %}
+
+    </div>
+
+  </div>
+
+</header>
