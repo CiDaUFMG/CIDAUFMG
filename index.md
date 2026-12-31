@@ -4,6 +4,9 @@ layout: home
 hero_title: Ciência de Dados e Inteligência Artificial na Medicina Veterinária
 hero_subtitle: Ensino, pesquisa, extensão e divulgação científica.
 hero_eyebrow: Escola de Veterinária · UFMG
+hero_highlight_title: "Em destaque:"
+hero_highlight: "Aqui vai ter um texto que quero destacar com notícia ou atualização recente."
+hero_link: "/pesquisa/"
 ---
 
 ## O que é o CiDa?
