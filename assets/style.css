@@ -697,6 +697,7 @@ input:focus-visible {
         justify-content: flex-start;
         flex-wrap: wrap;
         gap: 18px;
+       transform: none;
     }
 
     .footer .partners img {
