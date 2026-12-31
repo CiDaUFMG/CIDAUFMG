@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title != 'Início' %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
+<meta name="description" content="{{ page.summary | default: site.description | escape }}">
+<link rel="icon" href="{{ '/assets/imagens/favicon.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+<script src="{{ '/assets/site.js' | relative_url }}" defer></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+{% include header.html %}
+<main id="conteudo" class="wrap">{{ content }}</main>
+{% include footer.html %}
+</body>
+</html>

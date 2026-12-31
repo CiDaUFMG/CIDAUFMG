@@ -1,0 +1,46 @@
+title: CiDa UFMG
+description: Ciência de Dados e Inteligência Artificial na Medicina Veterinária
+url: https://cidaufmg.github.io
+baseurl: /CIDAUFMG
+lang: pt-BR
+markdown: kramdown
+repository_url: https://github.com/CiDaUFMG/CIDAUFMG
+exclude:
+- README.md
+- MANUAL.md
+- LICENSE
+- modelos
+- Gemfile
+- Gemfile.lock
+- '**/arquivos/**/*.Rmd'
+- '**/arquivos/**/*.rmd'
+- '**/arquivos/**/*.qmd'
+defaults:
+- scope:
+    path: ''
+  values:
+    layout: page
+- scope:
+    path: disciplinas
+  values:
+    layout: entry
+- scope:
+    path: cursos
+  values:
+    layout: entry
+- scope:
+    path: grupo-de-estudo
+  values:
+    layout: entry
+- scope:
+    path: pesquisa
+  values:
+    layout: entry
+- scope:
+    path: publicacoes
+  values:
+    layout: entry
+- scope:
+    path: biblioteca
+  values:
+    layout: entry

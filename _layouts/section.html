@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<article class="prose"><h1>{{ page.title | escape }}</h1>{{ content }}</article>
+{% assign entries = site.pages | sort: 'title' %}{% if page.section == 'grupo-de-estudo' %}{% assign entries = site.pages | sort: 'path' | reverse %}{% endif %}
+{% assign count = 0 %}
+<div class="search" hidden><label for="search">Buscar nesta seção</label><input type="search" id="search" placeholder="Digite uma palavra…"></div>
+<div class="cards" id="entries">
+{% for entry in entries %}{% assign parts = entry.path | split: '/' %}{% assign first = parts | first %}{% assign last = parts | last %}{% assign n = parts | size %}
+{% if first == page.section and n == 3 and last == 'index.md' and entry.title %}
+{% assign count = count | plus: 1 %}<a class="tile" href="{{ entry.url | relative_url }}"><h2>{{ entry.title | escape }}</h2>{% if entry.summary %}<p>{{ entry.summary | escape }}</p>{% endif %}<span class="more">Acessar →</span></a>
+{% endif %}{% endfor %}
+</div>
+{% if count == 0 %}<p class="empty">Os conteúdos desta seção serão disponibilizados em breve.</p>{% endif %}<p id="no-results" class="empty" hidden>Nenhum conteúdo encontrado.</p>

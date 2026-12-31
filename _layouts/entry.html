@@ -1,0 +1,11 @@
+---
+layout: default
+---
+{% assign parts = page.path | split: '/' %}{% assign area = parts | first %}{% assign area_url = area | prepend: '/' | append: '/' %}
+<a class="back" href="{{ area_url | relative_url }}">← Voltar à seção</a>
+<article class="prose"><h1>{{ page.title | escape }}</h1>{% if page.summary %}<p class="lead">{{ page.summary | escape }}</p>{% endif %}{{ content }}</article>
+{% assign prefix = page.url | append: 'arquivos/' %}{% assign len = prefix | size %}{% assign files = site.static_files | sort: 'path' %}{% assign allowed = '.pdf,.ipynb,.zip,.html,.py,.r,.csv,.xlsx,.xls,.docx,.pptx,.txt,.json,.tsv,.png,.jpg,.jpeg,.svg,.webp,.mp4,.bib,.ris,.md' | split: ',' %}{% assign count = 0 %}
+{% capture attachments %}{% for file in files %}{% assign start = file.path | slice: 0, len %}{% assign ext = file.extname | downcase %}{% assign tail = file.path | remove_first: prefix %}{% unless tail contains '/' %}{% if start == prefix and allowed contains ext %}{% assign count = count | plus: 1 %}
+<li><span class="filetype">{{ ext | remove: '.' | upcase }}</span><a href="{{ file.path | relative_url | escape }}"{% unless ext == '.pdf' or ext == '.html' %} download{% endunless %}>{{ file.name | escape }}</a>{% if ext == '.ipynb' %}<a class="small" href="{{ site.repository_url }}/blob/main{{ file.path | uri_escape }}">Visualizar no GitHub</a>{% endif %}</li>
+{% endif %}{% endunless %}{% endfor %}{% endcapture %}
+{% if count > 0 %}<section class="attachments"><h2>Arquivos e materiais</h2><ul>{{ attachments }}</ul></section>{% endif %}
