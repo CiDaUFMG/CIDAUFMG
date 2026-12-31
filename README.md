@@ -1,17 +1,9 @@
-<p align="center">
-  <img src="/site/assets/logo-preto-ingles-final-cida.png" alt="CiDa UFMG Logo" width="450px">
-</p>
+# CiDa UFMG — site institucional
 
-<h1 align="center">CiDa [Ciência de Dados, IA e Animais]</h1>
+[Visitar o site](https://cidaufmg.github.io/CIDAUFMG/) · [Manual de manutenção](MANUAL.md)
 
-<p align="center">
-  <b>Grupo de Estudos e Pesquisa da Escola de Veterinária da UFMG</b><br>
-  <i>Inteligência artificial e análise de dados aplicadas à medicina veterinária.</i>
-</p>
+O site usa GitHub Pages e Jekyll. Os textos são mantidos em Markdown; cada seção tem uma pasta própria. Para criar uma página nova, copie `modelos/index.md` para uma pasta da seção e edite o título e o texto. Anexos comuns na subpasta `arquivos/` aparecem automaticamente na página correspondente.
 
-<!-- <p align="center">
-  <a href="https://vet.ufmg.br/"><img src="https://img.shields.io/badge/UFMG-Escola%20de%20Veterin%C3%A1ria-0056b3?style=flat-square" alt="UFMG"></a>
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
-  <img src="https://img.shields.io/badge/Área-Data%20Science%20%26%20AI-green?style=flat-square" alt="Data Science & AI">
-  <img src="https://img.shields.io/badge/Encontros-Semanais-orange?style=flat-square" alt="Encontros Semanais"> 
-</p> */ -->
+As pastas `_layouts`, `_includes`, `_data` e `assets` contêm a estrutura visual. Não é necessário editá-las para publicar materiais.
+
+O código do site conserva a licença MIT original. Materiais de terceiros permanecem sujeitos às suas licenças e permissões próprias.
