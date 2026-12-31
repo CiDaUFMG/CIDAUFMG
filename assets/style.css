@@ -425,6 +425,7 @@ p {
 /* Aparência geral do rodapé */
 
 .footer {
+    width: 100%;
     border-top: 1px solid var(--line);
     background: var(--paper);
     padding: 27px 0;
@@ -432,52 +433,95 @@ p {
     color: var(--muted);
 }
 
-/* Alinhamento entre textos e logotipos */
+
+/* Organização horizontal dos três blocos */
 
 .footer .footer-inner {
     display: flex;
-    justify-content: space-between;
+    justify-content: flex-start;
     align-items: center;
     flex-wrap: nowrap;
-    gap: 24px;
+    gap: 36px;
 }
 
-/* Textos posicionados à esquerda */
+
+/* BLOCO 01 — Textos e redes sociais */
 
 .footer-copy {
-    flex: 1 1 auto;
+    flex: 0 1 auto;
     min-width: 0;
+}
+
+.footer-copy strong {
+    color: var(--ink);
 }
 
 .footer p {
     margin: 4px 0;
 }
 
-/* Logotipos posicionados à direita */
+
+/* BLOCO 02 — Logotipos institucionais */
 
 .footer .partners {
     display: flex;
     align-items: center;
-    justify-content: flex-end;
+    justify-content: center;
     flex: 0 0 auto;
     flex-wrap: nowrap;
-    gap: 18px;
-    margin-left: auto;
+    gap: 24px;
+    margin-left: 0;
 }
+
 
 /* Hiperlinks dos logotipos */
 
 .footer .partners a {
     display: inline-flex;
     align-items: center;
+    text-decoration: none;
+    transition: opacity .2s ease;
 }
 
-/* Dimensões dos logotipos institucionais */
+.footer .partners a:hover {
+    opacity: .75;
+}
+
+
+/* Dimensões dos logotipos */
 
 .footer .partners img {
     width: auto;
     height: 68px;
     max-width: 155px;
+    object-fit: contain;
+}
+
+
+/* BLOCO 03 — Contador de visitas */
+
+.footer-visitors {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    gap: 6px;
+    min-width: 90px;
+    margin-left: auto;
+    text-align: center;
+}
+
+.footer-visitors strong {
+    color: var(--ink);
+    font-size: .85rem;
+}
+
+.footer-visitors img {
+    display: block;
+    width: auto;
+    height: 24px;
+    max-width: 110px;
     object-fit: contain;
 }
 
@@ -590,24 +634,30 @@ input:focus-visible {
 
 /* Rodapé em telas menores */
 
-@media (max-width: 760px) {
+@media (max-width: 900px) {
 
     .footer .footer-inner {
         flex-direction: column;
         align-items: flex-start;
-        gap: 18px;
+        gap: 24px;
     }
 
     .footer .partners {
         margin-left: 0;
         justify-content: flex-start;
         flex-wrap: wrap;
-        gap: 12px;
+        gap: 18px;
     }
 
     .footer .partners img {
         height: 50px;
         max-width: 115px;
+    }
+
+    .footer-visitors {
+        margin-left: 0;
+        align-items: flex-start;
+        text-align: left;
     }
 
 }
@@ -655,5 +705,3 @@ input:focus-visible {
 /* ==================================================
    FIM DA FOLHA DE ESTILOS
    ================================================== */
-
-}
