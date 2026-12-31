@@ -1,5 +1,3 @@
-- title: Início
-  url: /
 - title: Sobre
   url: /sobre/
 - title: Projetos de Pesquisa
@@ -17,8 +15,10 @@
 - title: Publicações
   url: /publicacoes/
   description: Produção científica do grupo.
+
 - title: Biblioteca
   url: /biblioteca/
   description: Leituras, guias, códigos e materiais de estudo.
+
 - title: Contato
   url: /contato/
