@@ -1,26 +1,29 @@
-- title: Início
-  url: /
 - title: Sobre
   url: /sobre/
+
+- title: Projetos de Pesquisa
+  url: /pesquisa/
+  description: Projetos de pesquisa, iniciação científica, TCC, mestrado e doutorado.
+
+- title: Grupo de Estudo
+  url: /grupo-de-estudo/
+  description: Encontros para discutir métodos, códigos e aplicações de ciência de dados e inteligência artificial na Medicina Veterinária.
+
 - title: Disciplinas
   url: /disciplinas/
-  description: Ementas, aulas e materiais de disciplinas ofertadas ou apoiadas pelo
-    CiDa.
+  description: Ementas, aulas e materiais de disciplinas ofertadas ou apoiadas pelo CiDa.
+
 - title: Cursos
   url: /cursos/
   description: Cursos, oficinas e atividades de formação.
-- title: Grupo de estudo
-  url: /grupo-de-estudo/
-  description: Encontros para discutir métodos, códigos e aplicações de ciência de
-    dados e inteligência artificial na Medicina Veterinária.
-- title: Pesquisa
-  url: /pesquisa/
-  description: Projetos de pesquisa, iniciação científica, TCC, mestrado e doutorado.
+
 - title: Publicações
   url: /publicacoes/
   description: Produção científica do grupo.
+
 - title: Biblioteca
   url: /biblioteca/
   description: Leituras, guias, códigos e materiais de estudo.
+
 - title: Contato
   url: /contato/
